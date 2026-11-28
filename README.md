@@ -31,13 +31,13 @@ ChurnIQ is a machine learning project designed to analyze customer churn, train 
 
 The project contains two separate Streamlit applications:
 
-### Application 1: Telecom Churn Prediction
+### Application 1: Telecom Churn Prediction(example application)
 - File: `app.py`
 - Designed specifically for the telecom churn dataset.
 - Uses the trained telecom churn model and its associated artifacts.
 - Provides telecom customer churn predictions and analysis.
 
-### Application 2: Universal Dataset Analysis
+### Application 2: Universal Dataset Analysis(supports various datasets)
 - File: `app (1).py`
 - Designed to support different uploaded datasets.
 - Analyzes the uploaded dataset and generates predictions and churn-related analysis according to the implemented functionality.
