@@ -1,5 +1,30 @@
 # ChurnIQ – Customer Churn Intelligence Platform
 
+###DEPLOYMENT 
+Applications
+
+1. Generalized Customer Churn Prediction
+   
+This application is developed using Streamlit and Machine Learning. It allows users to upload different datasets and perform customer churn predictions based on the uploaded data.
+Features:
+- Supports different datasets.
+- Performs data processing and prediction.
+- Provides an interactive user interface.
+- Displays prediction results.
+
+Live Demo: https://customerchurnprediction-evb34vvvh9tmt4c2ygoagr.streamlit.app/
+
+2. Customer Churn Prediction – Example Application
+
+This application demonstrates customer churn prediction using a specific dataset. It explains how customer data is processed and how the machine learning model predicts whether a customer is likely to churn.
+Features:
+- Uses a specific customer dataset.
+- Demonstrates the prediction process.
+- Displays customer churn prediction results.
+- Provides an interactive Streamlit interface.
+
+Live Demo: https://customerchurnprediction-hwzzf9xxgcus6dncv9jxgm.streamlit.app/
+
 ## 1. Project Overview
 
 ChurnIQ is a machine learning project designed to analyze customer churn, train and evaluate machine learning models, and generate predictions and visualizations.
